@@ -1,0 +1,27 @@
+cBioPortal kolorektal TCGA aday gen kanıtı
+============================================================
+Aday gen sayısı: 18
+Sorgulanan çalışma sayısı: 2
+Toplam gen-çalışma satırı: 36
+Çalışmalar: coadread_tcga_pan_can_atlas_2018 (594 örnek), coadread_tcga (640 örnek)
+Gen bazında mutasyonlu örnek / toplam örnek (mutasyon kaydı):
+  APC: coadread_tcga_pan_can_atlas_2018: 387/594 (%65.2); coadread_tcga: 160/640 (%25.0); toplam 880 mutasyon kaydı
+  TP53: coadread_tcga_pan_can_atlas_2018: 314/594 (%52.9); coadread_tcga: 120/640 (%18.8); toplam 454 mutasyon kaydı
+  KRAS: coadread_tcga_pan_can_atlas_2018: 218/594 (%36.7); coadread_tcga: 96/640 (%15.0); toplam 319 mutasyon kaydı
+  VCAN: coadread_tcga_pan_can_atlas_2018: 50/594 (%8.4); coadread_tcga: 18/640 (%2.8); toplam 130 mutasyon kaydı
+  CDH12: coadread_tcga_pan_can_atlas_2018: 24/594 (%4.0); coadread_tcga: 13/640 (%2.0); toplam 43 mutasyon kaydı
+  PDE3A: coadread_tcga_pan_can_atlas_2018: 27/594 (%4.5); coadread_tcga: 5/640 (%0.8); toplam 33 mutasyon kaydı
+  C2CD5: coadread_tcga_pan_can_atlas_2018: 17/594 (%2.9); coadread_tcga: 5/640 (%0.8); toplam 31 mutasyon kaydı
+  PCDHB13: coadread_tcga_pan_can_atlas_2018: 22/594 (%3.7); coadread_tcga: 7/640 (%1.1); toplam 31 mutasyon kaydı
+  CDC27: coadread_tcga_pan_can_atlas_2018: 12/594 (%2.0); coadread_tcga: 10/640 (%1.6); toplam 29 mutasyon kaydı
+  ARHGAP9: coadread_tcga_pan_can_atlas_2018: 14/594 (%2.4); coadread_tcga: 7/640 (%1.1); toplam 22 mutasyon kaydı
+  SEC14L1: coadread_tcga_pan_can_atlas_2018: 15/594 (%2.5); coadread_tcga: 3/640 (%0.5); toplam 20 mutasyon kaydı
+  CCDC62: coadread_tcga_pan_can_atlas_2018: 12/594 (%2.0); coadread_tcga: 1/640 (%0.2); toplam 14 mutasyon kaydı
+  CCNT1: coadread_tcga_pan_can_atlas_2018: 10/594 (%1.7); coadread_tcga: 3/640 (%0.5); toplam 13 mutasyon kaydı
+  ERN1: coadread_tcga_pan_can_atlas_2018: 6/594 (%1.0); coadread_tcga: 0/640 (%0.0); toplam 6 mutasyon kaydı
+  MUC19: coadread_tcga_pan_can_atlas_2018: 2/594 (%0.3); coadread_tcga: 0/640 (%0.0); toplam 2 mutasyon kaydı
+  COX7C: coadread_tcga_pan_can_atlas_2018: 0/594 (%0.0); coadread_tcga: 0/640 (%0.0); toplam 0 mutasyon kaydı
+  KRBA2: coadread_tcga_pan_can_atlas_2018: 0/594 (%0.0); coadread_tcga: 0/640 (%0.0); toplam 0 mutasyon kaydı
+  PCDHB9: coadread_tcga_pan_can_atlas_2018: 0/594 (%0.0); coadread_tcga: 0/640 (%0.0); toplam 0 mutasyon kaydı
+Kanıt tablosu: results/cbioportal_aday_kanit.tsv (36 kayıt)
+Not: OncoKB /api/v1/genes/{gene} uç noktası 401 (API anahtarı gerektiriyor); COSMIC web gene sayfaları login sayfasına yönlendiriyor.

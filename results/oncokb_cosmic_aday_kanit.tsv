@@ -1,0 +1,19 @@
+gene	entrez_id	oncokb_curated	oncokb_gene_type	oncokb_highest_sensitive_level	oncokb_highest_resistance_level	in_oncokb_cancer_gene_list	cosmic_cgc_sanger	vogelstein_cancer_gene	oncokb_annotated	oncokb_summary
+APC	324	True	TSG			True	True	True	True	APC, a tumor suppressor involved in WNT signaling, is recurrently altered in colorectal cancer.
+ARHGAP9		False				False	False	False	False	
+C2CD5		False				False	False	False	False	
+CCDC62		False				False	False	False	False	
+CCNT1		False				False	False	False	False	
+CDC27		False				False	False	False	False	
+CDH12		False				False	False	False	False	
+COX7C		False				False	False	False	False	
+ERN1		False				False	False	False	False	
+KRAS	3845	True	ONCOGENE	1	R1	True	True	True	True	KRAS, a GTPase which functions as an upstream regulator of the MAPK pathway, is frequently mutated in various cancer types including lung, colorectal and pancreatic cancers.
+KRBA2		False				False	False	False	False	
+MUC19		False				False	False	False	False	
+PCDHB13		False				False	False	False	False	
+PCDHB9		False				False	False	False	False	
+PDE3A		False				False	False	False	False	
+SEC14L1		False				False	False	False	False	
+TP53	7157	True	TSG	3A		True	True	True	True	TP53, a tumor suppressor in the DNA damage pathway, is the most frequently mutated gene in cancer.
+VCAN		False				False	False	False	False	

@@ -1,0 +1,28 @@
+OncoKB / COSMIC CGC aday gen kanıtı
+============================================================
+Aday gen sayısı: 18
+OncoKB küratörlü gen: 3
+COSMIC CGC (sangerCGC) işaretli gen: 3
+Kaynak: OncoKB /api/v1/utils/allCuratedGenes ve /api/v1/utils/cancerGeneList (COSMIC CGC bayrağı)
+Varyant düzeyi OncoKB API'si kimlik doğrulama istediği için (HTTP 401) gen düzeyi kanıt kullanıldı.
+
+APC: OncoKB_kuratorlu=True, tip=TSG, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=True, Vogelstein=True
+ARHGAP9: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+C2CD5: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+CCDC62: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+CCNT1: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+CDC27: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+CDH12: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+COX7C: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+ERN1: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+KRAS: OncoKB_kuratorlu=True, tip=ONCOGENE, en_yuksek_duyarlilik=1, en_yuksek_direnc=R1, COSMIC_CGC=True, Vogelstein=True
+KRBA2: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+MUC19: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+PCDHB13: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+PCDHB9: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+PDE3A: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+SEC14L1: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+TP53: OncoKB_kuratorlu=True, tip=TSG, en_yuksek_duyarlilik=3A, en_yuksek_direnc=-, COSMIC_CGC=True, Vogelstein=True
+VCAN: OncoKB_kuratorlu=False, tip=-, en_yuksek_duyarlilik=-, en_yuksek_direnc=-, COSMIC_CGC=False, Vogelstein=False
+
+Kanıt tablosu: results/oncokb_cosmic_aday_kanit.tsv (18 kayıt)

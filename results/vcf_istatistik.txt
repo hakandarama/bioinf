@@ -1,0 +1,25 @@
+VarScan VCF istatistikleri
+============================================================
+Ham SNP VCF: 36722 kayıt
+Ham indel VCF: 4614 kayıt
+Ham SNP SS dağılımı: SS=1:32390, SS=2:3274, SS=3:871, SS=5:187
+Ham indel SS dağılımı: SS=1:4054, SS=2:480, SS=3:63, SS=5:17
+Yüksek-güven somatik SNP: 324
+Yüksek-güven somatik indel: 42
+Ham somatik SNP: 3274
+Ham somatik indel: 480
+Ham somatik SNP tümör FREQ dağılımı: 10-20%:726, 20-50%:1354, <10%:236, >=50%:958
+Ham somatik SNP düşük VAF (<10%) kayıt: 236
+Ham somatik SNP normal FREQ >0 kayıt: 109
+Ham somatik indel tümör FREQ dağılımı: 10-20%:147, 20-50%:157, <10%:44, >=50%:132
+Ham somatik indel düşük VAF (<10%) kayıt: 44
+Ham somatik indel normal FREQ >0 kayıt: 29
+HC somatik SNP tümör FREQ dağılımı: 10-20%:70, 20-50%:74, >=50%:180
+HC somatik SNP düşük VAF (<10%) kayıt: 0
+HC somatik SNP normal FREQ >0 kayıt: 14
+HC somatik indel tümör FREQ dağılımı: 10-20%:12, 20-50%:10, >=50%:20
+HC somatik indel düşük VAF (<10%) kayıt: 0
+HC somatik indel normal FREQ >0 kayıt: 7
+HC SNP SSC dağılımı: 15-29:122, 30-59:20, <15:162, >=60:20
+HC indel SSC dağılımı: 15-29:15, 30-59:2, <15:25
+HC SNP Ti/Tv: 200/124 = 1.61

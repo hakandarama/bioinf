@@ -1,0 +1,23 @@
+# Kalite kontrol özeti (FastQC v0.13.0, MultiQC v1.35)
+
+Girdi: 4 FASTQ dosyası (normal R1/R2, tümör R1/R2), hg19 chr5/12/17 alt kümesi.
+Ayrıntılı raporlar: `results/fastqc/*_fastqc.html` ve `results/multiqc/multiqc_report.html`.
+Ham veriler ve BAM/SAM dosyaları boyut nedeniyle depoya eklenmemiştir.
+
+## FastQC / MultiQC özeti
+
+| Örnek | Dosya | Okuma sayısı | Okuma uzunluğu | GC | Duplikasyon | Durum |
+|---|---|---:|---:|---:|---:|---|
+| Normal | normal_R1/R2 | 10.602.766 (her dosya) | 101 bp | %49 | %26,4 / %25,3 | Tüm modüller PASS |
+| Tümör | tumor_R1/R2 | 16.293.448 (her dosya) | 101 bp | %53 | %43,0 / %41,9 | Per Sequence GC Content FAIL; Sequence Duplication Levels WARN; diğer modüller PASS |
+
+Not: Tümör örneklerindeki GC kayması ve yüksek duplikasyon oranı, tümör genomundaki kopya sayısı değişimleri ve/veya kütüphane özellikleriyle uyumlu olabilir; hizalama ve varyant çağırma öncesinde ek filtre olarak MAPQ >= 20 ve PCR duplicate çıkarımı uygulanmıştır.
+
+## Hizalama / BAM özeti (final BAM, MAPQ >= 20 + markdup -r)
+
+| Örnek | Toplam okuma | Mapped | Properly paired | Supplementary |
+|---|---:|---:|---:|---:|
+| Normal (`results/normal.bam`) | 16.978.477 | %100,00 | %99,81 (16.944.066) | 2.064 |
+| Tümör (`results/tumor.bam`) | 22.703.873 | %100,00 | %99,51 (22.556.266) | 37.169 |
+
+Kaynak loglar: `logs/11_flagstat_normal.log`, `logs/11_flagstat_tumor.log`.

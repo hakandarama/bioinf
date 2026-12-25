@@ -1,0 +1,10 @@
+snpEff HC somatik anotasyon özeti
+============================================================
+Anotasyon kayıtları (SNP + indel): 1098
+HIGH/MODERATE anotasyon kayıtları: 83
+HIGH/MODERATE benzersiz varyantlar: 19
+Impact dağılımı: HIGH:24, LOW:69, MODERATE:59, MODIFIER:946
+En sık etkiler: intron_variant:554, intergenic_region:98, upstream_gene_variant:95, 3_prime_UTR_variant:81, downstream_gene_variant:74, missense_variant:59, splice_region_variant&intron_variant:43, synonymous_variant:26, 5_prime_UTR_variant:24, non_coding_transcript_exon_variant:20, stop_gained:15, splice_acceptor_variant&intron_variant:7, splice_donor_variant&intron_variant:1, stop_lost:1
+En sık genler: CTNNA1:46, CDC27:40, ANKS1B:30, TMUB2:27, PGS1:20, MTRR:19, R3HDM2:18, APC:15, TP53:15, SEC14L1:14, CDH18:11, ARHGAP9:11, MGAT4C:11, CNTROB:11, CDH12:9, RAD17:9, NOP16:9, SPECC1:9, MAP2K3:9, ANKFN1:9
+Dosya bazında HIGH/MODERATE kayıt: somatik.snp.Somatic.hc.ann.vcf:83
+Aday tablosu: results/annotasyon_adaylari.tsv (83 kayıt)

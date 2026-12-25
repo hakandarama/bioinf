@@ -1,0 +1,12 @@
+genome ref/hg19.chr5_12_17.fa
+snapshotDirectory igv
+load results/normal.bam
+load results/tumor.bam
+maxPanelHeight 450
+goto chr5:112175423-112175423
+snapshot APC_chr5_112175423.png
+goto chr17:7577538-7577538
+snapshot TP53_chr17_7577538.png
+goto chr12:25398284-25398284
+snapshot KRAS_chr12_25398284.png
+exit

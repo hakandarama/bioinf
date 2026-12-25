@@ -1,0 +1,19 @@
+# Ham veri, referans ve büyük ara dosyalar depoya eklenmez
+data/
+ref/
+logs/
+results/*.bam
+results/*.bam.bai
+results/*.sam
+results/nt.mpileup
+results/fastqc/*_fastqc.zip
+results/multiqc/multiqc_data/
+
+
+# Yerel/geçici dosyalar
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+.~lock*
+*.tmp
